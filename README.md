@@ -1,2 +1,26 @@
-# supply-chain-logistics-performance-tracker
-Power BI portfolio starter for Supply Chain &amp; Logistics Performance Tracker using synthetic training examples
+# Supply Chain & Logistics Performance Tracker
+
+Interactive portfolio dashboard for supplier reliability, warehouse fulfillment, order lead times and on-time delivery. Every row is fictional and generated for demonstration; no real supplier or company data is used.
+
+## Open and run
+- [Open the interactive dashboard](https://nikitagulia.github.io/project-dashboard.html?project=supply-chain-logistics-performance-tracker).
+- Or run locally: clone this repository, start `python -m http.server 8000`, and open `http://localhost:8000/dashboard/`. Internet is needed for the hosted dashboard engine and Chart.js.
+- Import `data/sample.csv` into Power BI and create the measures in `dax/measures.dax` to reproduce the analytical view.
+
+## Dashboard
+Filter by region, warehouse and supplier. KPI cards show order count, weighted fill rate, on-time delivery and average lead time. Charts compare order value by region and monthly order value. The records table exposes the selected synthetic rows.
+
+## Data & model
+`data/sample.csv` has one row per fictional order. The recommended star schema and relationship directions are documented in `docs/DATA_MODEL.md`. Use one-to-many, single-direction relationships from Date, Supplier, Product, Warehouse and Region dimensions into the order-line fact.
+
+## Measures & interpretation
+Measures include orders, ordered/shipped units, weighted fill rate, on-time rate, lead time and order value. Review the small sample counts before comparing segments; the data are illustrative and do not support real procurement decisions.
+
+## Repository map
+- `dashboard/` — dashboard entry point
+- `data/` — synthetic CSV
+- `dax/` — Power BI measures
+- `docs/` — model guidance and sample findings
+- `screenshots/` — captured dashboard overview
+
+**Author:** Nikita Gulia · **License:** portfolio/educational sample.
