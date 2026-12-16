@@ -7,7 +7,7 @@ Interactive portfolio dashboard for supplier reliability, warehouse fulfillment,
 ## Open and run
 - [Open the interactive dashboard](https://nikitagulia.github.io/project-dashboard.html?project=supply-chain-logistics-performance-tracker).
 - Or run locally: clone this repository, start `python -m http.server 8000`, and open `http://localhost:8000/dashboard/`. Internet is needed for the hosted dashboard engine and Chart.js.
-- Import `data/sample.csv` into Power BI and create the measures in `dax/measures.dax` to reproduce the analytical view.
+- Import `data/sample.csv` into Power BI, rename the table to `Orders`, and create the measures in `dax/measures.dax` to reproduce the analytical view.
 
 ## Dashboard
 Filter by region, warehouse and supplier. KPI cards show order count, weighted fill rate, on-time delivery and average lead time. Charts compare order value by region and monthly order value. The records table exposes the selected synthetic rows.
